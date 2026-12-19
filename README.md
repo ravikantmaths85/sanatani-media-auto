@@ -1,0 +1,1 @@
+# sanatani-media-auto
