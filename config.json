@@ -1,0 +1,172 @@
+{
+  "channel_language": "hi",
+  "youtube_voice": "hi-IN-MadhurNeural",
+  "youtube_privacy": "private",
+  "gemini_script_model": "gemini-4-hydrogen",
+  "gemini_fallback_model": "gemini-3.5-flash-lite",
+  "youtube_category_id": "27",
+  "short_target_seconds": 70,
+  "long_form_target_minutes": 8,
+  "topics": [
+    {
+      "id": "karna-daan",
+      "title": "Karna: The Sun's Son Who Gave Away His Armour",
+      "format": "short",
+      "angle": "Karna's lifelong generosity and the moment he parts with his divine kavach and kundal",
+      "sources": "Mahabharata, Karna Parva and Udyoga Parva (the dialogue with Indra as a brahmin)",
+      "image_queries": ["Karna Mahabharata painting", "Surya Hindu sun god sculpture", "ancient Indian armour museum", "Mahabharata manuscript illustration"]
+    },
+    {
+      "id": "hanuman-sanjeevani",
+      "title": "Hanuman and the Mountain of Herbs",
+      "format": "short",
+      "angle": "Why Hanuman carried an entire mountain instead of one herb, and what the story teaches about devotion and humility",
+      "sources": "Valmiki Ramayana, Yuddha Kanda (the Sanjeevani episode)",
+      "image_queries": ["Hanuman painting", "Himalaya mountain herbs", "Ramayana manuscript Hanuman", "Indian miniature Hanuman"]
+    },
+    {
+      "id": "samudra-manthan",
+      "title": "Samudra Manthan: Churning the Ocean of Milk",
+      "format": "long_form",
+      "angle": "The full arc of the churning: Vasuki, Mandara, the poison, the fourteen treasures, and what the allegory means",
+      "sources": "Vishnu Purana, Bhagavata Purana, Mahabharata Adi Parva",
+      "image_queries": ["Samudra Manthan sculpture", "Angkor Wat churning of the ocean", "Vishnu sculpture India", "Hindu temple carving serpent"]
+    },
+    {
+      "id": "nachiketa",
+      "title": "Nachiketa and the Three Boons",
+      "format": "long_form",
+      "angle": "A boy who walks into the house of death and asks the question adults avoid",
+      "sources": "Katha Upanishad",
+      "image_queries": ["Upanishad manuscript", "Indian sage painting", "Hindu philosophy manuscript page", "ancient Indian palm leaf manuscript"]
+    },
+    {
+      "id": "ekalavya",
+      "title": "Ekalavya's Thumb: Devotion and Its Price",
+      "format": "short",
+      "angle": "Self-teaching, guru-dakshina, and the uneasy questions the story leaves open",
+      "sources": "Mahabharata, Adi Parva",
+      "image_queries": ["Ekalavya statue", "Indian archer sculpture", "ancient India bow and arrow", "Mahabharata painting archer"]
+    },
+    {
+      "id": "shabari",
+      "title": "Shabari's Berries: The Fruit of Pure Intent",
+      "format": "short",
+      "angle": "Why Rama accepted berries tasted first, and what bhakti means without status",
+      "sources": "Ramayana tradition, Aranya Kanda and later devotional retellings",
+      "image_queries": ["Shabari Rama painting", "Indian forest berries", "Ramayana miniature painting", "Hindu hermitage painting"]
+    },
+    {
+      "id": "dhruva",
+      "title": "Dhruva: The Boy Who Would Not Move",
+      "format": "short",
+      "angle": "A child's resolve, the pole star, and the idea of steadiness in practice",
+      "sources": "Bhagavata Purana, Canto 4",
+      "image_queries": ["Dhruva painting", "pole star night sky", "Indian miniature child devotee", "Himalaya night sky stars"]
+    },
+    {
+      "id": "prahlada-narasimha",
+      "title": "Prahlada and the Pillar",
+      "format": "long_form",
+      "angle": "The Narasimha avatara story and its argument about where the divine can be found",
+      "sources": "Bhagavata Purana, Canto 7; Vishnu Purana",
+      "image_queries": ["Narasimha temple sculpture", "Prahlada painting", "Hindu temple pillar carving", "Vishnu avatara miniature"]
+    },
+    {
+      "id": "savitri-satyavan",
+      "title": "Savitri and Satyavan: A Conversation with Death",
+      "format": "long_form",
+      "angle": "Savitri's questions to Yama and the idea of intelligence as the deepest form of courage",
+      "sources": "Mahabharata, Vana Parva (Savitri Upakhyana)",
+      "image_queries": ["Savitri Satyavan painting", "Indian forest path", "Mahabharata manuscript", "banyan tree India"]
+    },
+    {
+      "id": "ganesha-head",
+      "title": "Ganesha's Elephant Head: The Versions We Have",
+      "format": "short",
+      "angle": "Compare the Shiva Purana and Brahma Vaivarta Purana accounts instead of flattening them into one",
+      "sources": "Shiva Purana, Rudra Samhita; Brahma Vaivarta Purana",
+      "image_queries": ["Ganesha sculpture", "Ganesha temple idol", "Indian stone carving Ganesha", "Hindu festival Ganesha"]
+    },
+    {
+      "id": "nataraja",
+      "title": "Why Nataraja Dances",
+      "format": "short",
+      "angle": "The five acts in the cosmic dance and why the ring of fire matters",
+      "sources": "Shaiva Agama tradition; Chidambaram temple iconography",
+      "image_queries": ["Nataraja bronze sculpture", "Chidambaram temple", "Shiva Nataraja statue", "Indian bronze casting"]
+    },
+    {
+      "id": "konark",
+      "title": "Konark: The Temple Built as a Chariot",
+      "format": "long_form",
+      "angle": "The 24 stone wheels, the geometry of the sundial, and what survives of the Sun Temple",
+      "sources": "Archaeological Survey of India records; Odisha temple tradition",
+      "image_queries": ["Konark Sun Temple wheel", "Konark temple sculpture", "Sun temple Odisha stone", "ancient Indian temple architecture"]
+    },
+    {
+      "id": "arjuna-vishada",
+      "title": "Arjuna's Collapse: The Opening of the Bhagavad Gita",
+      "format": "long_form",
+      "angle": "Why the Gita begins with a breakdown on a battlefield rather than a lecture",
+      "sources": "Bhagavad Gita, Chapter 1",
+      "image_queries": ["Kurukshetra battlefield painting", "Bhagavad Gita manuscript", "Krishna Arjuna chariot painting", "ancient Indian chariot"]
+    },
+    {
+      "id": "sudama",
+      "title": "Sudama's Handful of Rice",
+      "format": "short",
+      "angle": "Friendship across wealth, and the gift that costs the giver something",
+      "sources": "Bhagavata Purana, Canto 10",
+      "image_queries": ["Sudama Krishna painting", "Indian village hut", "rice grains bowl", "Indian miniature friendship"]
+    },
+    {
+      "id": "ganga-avataran",
+      "title": "Ganga's Descent",
+      "format": "short",
+      "angle": "Bhagiratha's penance, Shiva's hair, and why the river is treated as a person",
+      "sources": "Valmiki Ramayana, Bala Kanda; Bhagavata Purana, Canto 9",
+      "image_queries": ["Ganga river Haridwar", "Shiva Ganga painting", "Ganges ghat India", "Himalaya river source"]
+    },
+    {
+      "id": "chausar-dharma",
+      "title": "The Game of Dice: Questions of Dharma",
+      "format": "long_form",
+      "angle": "The Sabha Parva episode read as a study in silence, consent, and the limits of rules",
+      "sources": "Mahabharata, Sabha Parva",
+      "image_queries": ["Mahabharata dice game painting", "ancient Indian court painting", "Indian miniature palace scene", "Mahabharata manuscript court"]
+    },
+    {
+      "id": "kumbh-mela",
+      "title": "Kumbh Mela: Why Millions Gather at the Sangam",
+      "format": "short",
+      "angle": "The astronomy behind the timing, the akharas, and the Shahi Snan",
+      "sources": "Puranic tradition on the Kumbh; Prayagraj administration records",
+      "image_queries": ["Kumbh Mela pilgrims", "Prayagraj Sangam confluence", "sadhu Kumbh Mela", "Ganges boat India"]
+    },
+    {
+      "id": "four-yugas",
+      "title": "The Four Yugas: Time in Hindu Cosmology",
+      "format": "long_form",
+      "angle": "Yuga lengths, the day of Brahma, and how cyclical time changes the meaning of history",
+      "sources": "Vishnu Purana, Book 1; Bhagavata Purana, Canto 3",
+      "image_queries": ["Hindu cosmology manuscript", "Vishnu Purana page", "ancient Indian astronomy", "Jantar Mantar instrument"]
+    },
+    {
+      "id": "sita-valmiki",
+      "title": "Reading Sita's Trial Carefully",
+      "format": "long_form",
+      "angle": "What Valmiki actually writes in the Uttara Kanda, and how later retellings argue with it",
+      "sources": "Valmiki Ramayana, Uttara Kanda; comparative notes on Tulsidas and regional retellings",
+      "image_queries": ["Sita Ramayana painting", "Ramayana manuscript illustration", "Indian miniature Sita", "Ayodhya temple"]
+    },
+    {
+      "id": "ayyappa",
+      "title": "Ayyappa of Sabarimala: The Vratham",
+      "format": "short",
+      "angle": "Why pilgrims carry Irumudikettu and observe 41 days of discipline",
+      "sources": "Sabarimala temple tradition; Kerala Devaswom records",
+      "image_queries": ["Sabarimala temple", "Ayyappa pilgrimage Kerala", "Irumudikettu pilgrim", "Western Ghats forest temple"]
+    }
+  ]
+}
