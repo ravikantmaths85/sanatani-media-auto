@@ -1,0 +1,90 @@
+name: YouTube Pipeline
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Video format"
+        type: choice
+        options: [short, long_form]
+        default: short
+      test_mode:
+        description: "Test run (private upload + downloadable preview)"
+        type: choice
+        options: ["true", "false"]
+        default: "true"
+  # Off-peak schedules. Uncomment when you are ready to go automatic.
+  # Times are UTC; the IST times are in the comments.
+  # schedule:
+  #   - cron: '37 12 * * *'      # daily Short, 18:07 IST
+  #   - cron: '23 11 * * 3,0'    # long-form Wed & Sun, 16:53 IST
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube-pipeline
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    env:
+      RUN_MODE: ${{ inputs.mode || (github.event.schedule == '23 11 * * 3,0' && 'long_form' || 'short') }}
+      TEST_MODE: ${{ inputs.test_mode || 'false' }}
+      SKIP_UPLOAD: "false"
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg and Devanagari fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-core fonts-noto-ui-core fonts-lohit-deva
+          fc-cache -f > /dev/null
+          fc-list :lang=hi | head -n 5
+
+      - name: Install Python libraries
+        run: pip install --no-cache-dir edge-tts requests pillow
+
+      - name: Build and publish
+        run: python3 generate_and_publish.py
+
+      - name: Upload preview MP4 (test runs only)
+        if: ${{ inputs.test_mode == 'true' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: preview-${{ inputs.mode || 'short' }}
+          path: |
+            build/*.mp4
+            build/captions.srt
+            build/*_thumb.jpg
+          retention-days: 2
+          if-no-files-found: warn
+
+      - name: Commit the updated posted history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posted_history.json
+          if git diff --staged --quiet; then
+            echo "No history change to commit."
+            exit 0
+          fi
+          git commit -m "chore: record upload in posted history"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
